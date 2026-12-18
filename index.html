@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NPTEL IKSMaster • Essence of Indian Knowledge Systems Practice Suite</title>
+    <meta name="description" content="Master Essence of Indian Knowledge Systems (IKS) with 175 interactive practice questions across all 3 modules, flashcards, timed exams, and analytics.">
+    
+    <!-- Google Fonts: Retro Tech & Brutalist Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Canvas for Confetti -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- App Header -->
+    <header class="app-header">
+        <div class="brand-container" onclick="showView('config')">
+            <div class="brand-logo-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                    <path d="M12 12a3 3 0 0 0 3-3"></path>
+                </svg>
+            </div>
+            <div class="brand-text">
+                <h1>IKSMaster <span class="pill-badge">NPTEL / IKS</span></h1>
+                <p>Essence of Indian Knowledge Systems Suite</p>
+            </div>
+        </div>
+
+        <nav class="nav-tabs" aria-label="Main Navigation">
+            <button class="nav-tab-btn active" id="tab-quiz" onclick="showView('config')">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+                Practice & Exam
+            </button>
+            <button class="nav-tab-btn" id="tab-flashcards" onclick="showView('flashcards')">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+                Flashcards
+            </button>
+            <button class="nav-tab-btn" id="tab-qbank" onclick="showView('qbank')">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path><path d="M6 6h10"></path><path d="M6 10h10"></path></svg>
+                Question Bank
+            </button>
+        </nav>
+
+        <div class="header-controls">
+            <button class="icon-btn" id="btn-sound-toggle" onclick="toggleSound()" title="Toggle Sound FX (S)">
+                <svg id="sound-icon-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+                <svg id="sound-icon-off" style="display:none;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
+            </button>
+            <button class="icon-btn" id="btn-theme-toggle" onclick="toggleTheme()" title="Toggle Light / Dark Mode (T)">
+                <svg id="theme-icon-dark" style="display:none;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                <svg id="theme-icon-light" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            </button>
+            <button class="icon-btn" onclick="openShortcutsModal()" title="Keyboard Shortcuts (?)">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="app-main">
+
+        <!-- ==========================================================================
+             VIEW 1: QUIZ SETUP / CONFIGURATION
+             ========================================================================== -->
+        <section class="view-section active" id="view-config">
+            <div class="config-card">
+                <div class="hero-banner">
+                    <div class="hero-badge">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        3 Modules • 175 Verified Questions
+                    </div>
+                    <h2>Master Indian Knowledge Systems (IKS)</h2>
+                    <p>Customize your practice session or simulate real NPTEL exam conditions across historical contexts, scientific streams, mathematics (Ganita), astronomy, and cultural traditions.</p>
+                </div>
+
+                <div class="config-grid">
+                    <!-- Mode Selection -->
+                    <div class="config-group">
+                        <div class="config-group-header">
+                            <div>
+                                <div class="config-group-title">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><polygon points="12 6 12 12 16 14"></polygon></svg>
+                                    Study Mode
+                                </div>
+                                <div class="config-group-subtitle">Choose how you want to test yourself</div>
+                            </div>
+                        </div>
+                        <div class="mode-cards">
+                            <div class="mode-card selected" id="mode-practice" onclick="setQuizMode('practice')">
+                                <div class="mode-icon">🧪</div>
+                                <div class="mode-details">
+                                    <h4>Practice Mode</h4>
+                                    <p>Instant answer reveal, detailed rationale, formula breakdowns, and live streak counters.</p>
+                                </div>
+                            </div>
+                            <div class="mode-card" id="mode-exam" onclick="setQuizMode('exam')">
+                                <div class="mode-icon">⏱️</div>
+                                <div class="mode-details">
+                                    <h4>Exam Simulation</h4>
+                                    <p>Timed countdown, question review grid, no hints until submission, and in-depth score analysis.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Week / Section Filter -->
+                    <div class="config-group">
+                        <div class="weeks-selection-header">
+                            <div>
+                                <div class="config-group-title">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path></svg>
+                                    Select Modules / Topics
+                                </div>
+                                <div class="config-group-subtitle">Focus on specific course modules or practice all 175 questions</div>
+                            </div>
+                            <div class="selection-actions">
+                                <button class="text-action-btn" onclick="selectAllWeeks(true)">Select All</button>
+                                <button class="text-action-btn" onclick="selectAllWeeks(false)">Clear</button>
+                            </div>
+                        </div>
+                        <div class="weeks-grid" id="weeks-filter-grid">
+                            <!-- Injected dynamically via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Options: Question Count & Question Pool -->
+                    <div class="config-group">
+                        <div class="config-group-header">
+                            <div>
+                                <div class="config-group-title">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                                    Session Length & Filter
+                                </div>
+                                <div class="config-group-subtitle">Select number of questions and question subset</div>
+                            </div>
+                        </div>
+                        <div style="display:flex; flex-direction:column; gap:14px;">
+                            <div>
+                                <div style="font-size:0.8rem; font-weight:700; color:var(--text-secondary); margin-bottom:8px;">QUESTION COUNT:</div>
+                                <div class="pill-options-row" id="count-pills">
+                                    <button class="filter-pill selected" onclick="setQuestionCount(15, this)">15 Qs</button>
+                                    <button class="filter-pill" onclick="setQuestionCount(30, this)">30 Qs</button>
+                                    <button class="filter-pill" onclick="setQuestionCount(65, this)">65 Qs</button>
+                                    <button class="filter-pill" onclick="setQuestionCount(999, this)">All Available (<span id="available-count-label">175</span>)</button>
+                                </div>
+                            </div>
+                            <div>
+                                <div style="font-size:0.8rem; font-weight:700; color:var(--text-secondary); margin-bottom:8px;">QUESTION SUBSET:</div>
+                                <div class="pill-options-row" id="subset-pills">
+                                    <button class="filter-pill selected" onclick="setQuestionSubset('all', this)">All Questions</button>
+                                    <button class="filter-pill" onclick="setQuestionSubset('bookmarks', this)">⭐ Starred Only (<span id="starred-count-label">0</span>)</button>
+                                    <button class="filter-pill" onclick="setQuestionSubset('mistakes', this)">❌ Mistakes Bank (<span id="mistakes-count-label">0</span>)</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="start-btn-container">
+                    <button class="btn-launch" onclick="startQuizSession()">
+                        <span>Start Session</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             VIEW 2: QUIZ ARENA
+             ========================================================================== -->
+        <section class="view-section" id="view-arena">
+            <div class="arena-card">
+                <!-- Arena Top Bar -->
+                <div class="arena-header">
+                    <div class="arena-week-tag" id="arena-week-badge">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+                        <span id="arena-section-title">Module 1: Essence of Indian Knowledge System</span>
+                    </div>
+
+                    <div class="arena-stats-bar">
+                        <div class="stat-badge timer" id="arena-timer" title="Elapsed Time">
+                            ⏱️ 00:00
+                        </div>
+                        <div class="stat-badge streak" id="arena-streak-badge">
+                            🔥 <span id="arena-streak">0</span> Streak
+                        </div>
+                        <div class="stat-badge" id="arena-score-badge">
+                            🎯 Score: <span id="arena-score">0</span>
+                        </div>
+                        <button class="icon-btn" id="btn-bookmark-current" onclick="toggleCurrentBookmark()" title="Bookmark this question (B)">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        </button>
+                        <button class="icon-btn" onclick="toggleQuestionPalette()" title="View Question Grid (G)">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="progress-wrapper">
+                    <div class="progress-info">
+                        <span>Question <strong id="arena-q-index">1</strong> of <strong id="arena-q-total">15</strong></span>
+                        <span id="arena-progress-percent">7%</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" id="arena-progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Question Text Box -->
+                <div class="question-box">
+                    <div class="question-number-lead" id="arena-q-lead">QUESTION 1</div>
+                    <div class="question-text" id="arena-question-text">Loading question...</div>
+                    
+                    <!-- Stylized Assertion & Reason Box (if applicable) -->
+                    <div class="ar-container" id="arena-ar-box" style="display:none;">
+                        <div class="ar-block assertion">
+                            <span class="ar-badge">Assertion (A)</span>
+                            <span id="ar-assertion-text"></span>
+                        </div>
+                        <div class="ar-block reason">
+                            <span class="ar-badge">Reason (R)</span>
+                            <span id="ar-reason-text"></span>
+                        </div>
+                    </div>
+
+                    <!-- Dynamic Interactive Diagram Container (if applicable) -->
+                    <div class="diagram-container" id="arena-diagram-box" style="display:none;">
+                        <!-- Injected SVG -->
+                    </div>
+                </div>
+
+                <!-- Options -->
+                <div class="options-list" id="arena-options-list">
+                    <!-- Dynamic option buttons -->
+                </div>
+
+                <!-- Explanation Drawer (Practice Mode) -->
+                <div class="explanation-card" id="arena-explanation-card">
+                    <div class="explanation-header">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                        Concept & Explanation
+                    </div>
+                    <div class="explanation-content" id="arena-explanation-text">
+                        Explanation details...
+                    </div>
+                </div>
+
+                <!-- Bottom Navigation Toolbar -->
+                <div class="arena-actions-bar">
+                    <div class="action-group-left">
+                        <button class="btn-action" id="btn-prev-question" onclick="goToPrevQuestion()">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                            Previous
+                        </button>
+                        <button class="btn-action" id="btn-flag-question" onclick="toggleCurrentFlag()">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path><line x1="4" y1="22" x2="4" y2="15"></line></svg>
+                            Flag for Review
+                        </button>
+                    </div>
+
+                    <div class="action-group-right">
+                        <button class="btn-action" onclick="toggleQuestionPalette()">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                            Palette (<span id="palette-count-answered">0</span>/<span id="palette-count-total">0</span>)
+                        </button>
+                        <button class="btn-action primary" id="btn-next-question" onclick="handleNextOrSubmit()">
+                            <span id="btn-next-text">Next Question</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             VIEW 3: FLASHCARDS
+             ========================================================================== -->
+        <section class="view-section" id="view-flashcards">
+            <div class="flashcard-wrapper">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                    <div>
+                        <h2 style="font-family:var(--font-heading); font-size:1.6rem; font-weight:800;">Flashcard Revision</h2>
+                        <p style="color:var(--text-secondary); font-size:0.85rem;">Click card or press Space to flip and test your recall.</p>
+                    </div>
+                    <div style="font-size:0.9rem; font-weight:700; color:var(--primary);">
+                        Card <span id="fc-index">1</span> of <span id="fc-total">195</span>
+                    </div>
+                </div>
+
+                <div class="flashcard-scene" onclick="flipCurrentCard()">
+                    <div class="flashcard" id="active-flashcard">
+                        <!-- Front Face -->
+                        <div class="flashcard-face front">
+                            <div class="flashcard-tag" id="fc-front-tag">Module 1: Essence of Indian Knowledge System</div>
+                            <div class="flashcard-body">
+                                <div class="flashcard-question" id="fc-front-q">Question text here...</div>
+                            </div>
+                            <div class="flashcard-hint">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path></svg>
+                                Click anywhere or press Space to reveal answer
+                            </div>
+                        </div>
+
+                        <!-- Back Face -->
+                        <div class="flashcard-face back">
+                            <div class="flashcard-tag" id="fc-back-tag">Verified Key Concept</div>
+                            <div class="flashcard-body">
+                                <div class="flashcard-answer-lead">CORRECT ANSWER</div>
+                                <div class="flashcard-answer-text" id="fc-back-a">Answer text here...</div>
+                            </div>
+                            <div class="flashcard-hint">
+                                Tap below to record your mastery
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flashcard-controls">
+                    <button class="btn-card-feedback needs-review" onclick="rateFlashcard('review')">
+                        🤔 Needs More Practice
+                    </button>
+                    <button class="btn-action" onclick="prevFlashcard()" title="Previous Card">
+                        ⬅ Prev
+                    </button>
+                    <button class="btn-action primary" onclick="nextFlashcard()" title="Next Card">
+                        Next ➡
+                    </button>
+                    <button class="btn-card-feedback mastered" onclick="rateFlashcard('mastered')">
+                        👍 Got It Down!
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             VIEW 4: QUESTION BANK
+             ========================================================================== -->
+        <section class="view-section" id="view-qbank">
+            <div class="qbank-card">
+                <div class="qbank-header">
+                    <h2>Complete Question & Concept Bank</h2>
+                    <p>Search all 175 course questions, Sanskrit terms, scientific methodologies, and answers.</p>
+                </div>
+
+                <div class="search-bar-row">
+                    <div class="search-input-wrapper">
+                        <svg class="search-icon-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        <input type="text" id="qbank-search-input" placeholder="Search keywords (e.g., Ganita, Sulba, Aryabhata, Ayurveda, Metallurgy, Indus)..." oninput="filterQuestionBank()">
+                    </div>
+                    <select class="select-week-filter" id="qbank-week-select" onchange="filterQuestionBank()">
+                        <option value="all">All Modules</option>
+                    </select>
+                </div>
+
+                <div class="qbank-results-list" id="qbank-results-container">
+                    <!-- Injected dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             VIEW 5: RESULTS SCREEN
+             ========================================================================== -->
+        <section class="view-section" id="view-results">
+            <div class="results-card">
+                <!-- Top Header Bar with Session Meta & Quick Tools -->
+                <div class="results-top-bar">
+                    <div class="results-session-info">
+                        <span class="session-mode-tag" id="result-mode-tag">Practice Session</span>
+                        <span class="session-date-tag" id="result-date-tag">Today</span>
+                        <span class="session-questions-tag" id="result-total-tag">15 Questions</span>
+                    </div>
+                    <div class="results-quick-tools">
+                        <button class="btn-tool" onclick="printScorecard()" title="Print or Save Scorecard (PDF)">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+                            Print Scorecard
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Hero Section: Dynamic Score Radial Gauge, Rank Badge & Feedback -->
+                <div class="results-hero">
+                    <div class="score-circle-wrapper">
+                        <div class="score-radial-glow" id="result-radial-glow"></div>
+                        <svg class="score-circle-svg" viewBox="0 0 180 180">
+                            <defs>
+                                <linearGradient id="scoreGradDynamic" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#0284c7" id="score-grad-stop-1" />
+                                    <stop offset="100%" stop-color="#38bdf8" id="score-grad-stop-2" />
+                                </linearGradient>
+                            </defs>
+                            <circle class="score-circle-track" cx="90" cy="90" r="76" />
+                            <circle class="score-circle-val" id="score-meter-circle" cx="90" cy="90" r="76" />
+                        </svg>
+                        <div class="score-display-center">
+                            <div class="score-number-big" id="result-score-percent">0%</div>
+                            <div class="score-percent-label">Accuracy</div>
+                            <div class="score-ratio-pill" id="result-score-ratio">0 / 0 Correct</div>
+                        </div>
+                    </div>
+
+                    <div class="rank-badge-container">
+                        <div class="rank-badge" id="result-rank-badge">
+                            🏆 IKS Vidwan / Scholar
+                        </div>
+                        <div class="nptel-cert-badge" id="result-nptel-cert">
+                            🎖️ NPTEL ELITE + GOLD
+                        </div>
+                    </div>
+
+                    <h3 id="result-title-msg" class="results-title-msg">
+                        Outstanding Performance!
+                    </h3>
+                    <p id="result-sub-msg" class="results-sub-msg">
+                        You have demonstrated strong grasp over the theoretical, scientific, and cultural foundations of Indian Knowledge Systems.
+                    </p>
+                </div>
+
+                <!-- 6 Comprehensive Performance Stat KPIs -->
+                <div class="results-stats-grid">
+                    <div class="result-stat-box stat-correct">
+                        <div class="stat-icon-wrapper correct">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        </div>
+                        <div class="result-stat-content">
+                            <div class="result-stat-val correct" id="result-stat-correct">0</div>
+                            <div class="result-stat-label">Correct Answers</div>
+                            <div class="result-stat-sub" id="result-stat-correct-pct">0% of total</div>
+                        </div>
+                    </div>
+
+                    <div class="result-stat-box stat-wrong">
+                        <div class="stat-icon-wrapper wrong">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                        </div>
+                        <div class="result-stat-content">
+                            <div class="result-stat-val wrong" id="result-stat-wrong">0</div>
+                            <div class="result-stat-label">Incorrect Answers</div>
+                            <div class="result-stat-sub" id="result-stat-wrong-pct">0% of total</div>
+                        </div>
+                    </div>
+
+                    <div class="result-stat-box stat-skipped">
+                        <div class="stat-icon-wrapper skipped">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="8" y1="12" x2="16" y2="12"></line></svg>
+                        </div>
+                        <div class="result-stat-content">
+                            <div class="result-stat-val skipped" id="result-stat-skipped">0</div>
+                            <div class="result-stat-label">Skipped / Unanswered</div>
+                            <div class="result-stat-sub" id="result-stat-skipped-pct">0% of total</div>
+                        </div>
+                    </div>
+
+                    <div class="result-stat-box stat-time">
+                        <div class="stat-icon-wrapper time">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        </div>
+                        <div class="result-stat-content">
+                            <div class="result-stat-val" id="result-stat-time">00:00</div>
+                            <div class="result-stat-label">Total Time</div>
+                            <div class="result-stat-sub" id="result-stat-mode-time">Duration</div>
+                        </div>
+                    </div>
+
+                    <div class="result-stat-box stat-pace">
+                        <div class="stat-icon-wrapper pace">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                        </div>
+                        <div class="result-stat-content">
+                            <div class="result-stat-val" id="result-stat-pace">0s</div>
+                            <div class="result-stat-label">Avg Pace / Q</div>
+                            <div class="result-stat-sub" id="result-stat-pace-label">Speed rating</div>
+                        </div>
+                    </div>
+
+                    <div class="result-stat-box stat-streak">
+                        <div class="stat-icon-wrapper streak">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg>
+                        </div>
+                        <div class="result-stat-content">
+                            <div class="result-stat-val streak-val" id="result-stat-streak">0</div>
+                            <div class="result-stat-label">Best Streak</div>
+                            <div class="result-stat-sub" id="result-stat-streak-sub">Consecutive correct</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Primary Action Controls Row -->
+                <div class="results-actions-row">
+                    <button class="btn-action danger-accent" id="btn-retake-missed" onclick="retakeMissedQuestions()">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path></svg>
+                        Practice Missed Questions (<span id="retake-missed-count">0</span>)
+                    </button>
+                    <button class="btn-action primary" onclick="retakeCurrentSession()">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M1 4v6h6M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
+                        Retake Full Test
+                    </button>
+                    <button class="btn-action" onclick="showView('config')">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        New Custom Session
+                    </button>
+                    <button class="btn-action" onclick="scrollToReview()">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                        Review All Answers Below
+                    </button>
+                </div>
+
+                <!-- Week by Week Performance Breakdown -->
+                <div class="breakdown-box">
+                    <div class="breakdown-header">
+                        <div>
+                            <h4>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                                Topic Mastery Breakdown
+                            </h4>
+                            <p class="breakdown-subtitle">Detailed module-by-module syllabus performance and targeted practice shortcuts</p>
+                        </div>
+                        <div class="breakdown-summary-badge" id="breakdown-mastery-summary">
+                            0/0 Topics Mastered
+                        </div>
+                    </div>
+                    <div class="breakdown-cards-grid" id="result-breakdown-bars">
+                        <!-- Injected -->
+                    </div>
+                </div>
+
+                <!-- Comprehensive Question Review Section -->
+                <div class="results-review-container" id="results-review-section">
+                    <div class="results-review-header">
+                        <div class="results-review-title">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+                            <div>
+                                <h4>In-Depth Question Review</h4>
+                                <p class="results-review-subtitle">Examine your choices, step-by-step solutions, formulas, and hydrogeological diagrams</p>
+                            </div>
+                        </div>
+
+                        <!-- Filter Tabs -->
+                        <div class="review-filters-bar" id="review-filters-bar">
+                            <button class="review-filter-pill active" data-filter="all" onclick="filterResultsReview('all', this)">
+                                All (<span id="rev-filter-all-cnt">0</span>)
+                            </button>
+                            <button class="review-filter-pill wrong" data-filter="wrong" onclick="filterResultsReview('wrong', this)">
+                                ❌ Incorrect (<span id="rev-filter-wrong-cnt">0</span>)
+                            </button>
+                            <button class="review-filter-pill correct" data-filter="correct" onclick="filterResultsReview('correct', this)">
+                                ✅ Correct (<span id="rev-filter-correct-cnt">0</span>)
+                            </button>
+                            <button class="review-filter-pill skipped" data-filter="skipped" onclick="filterResultsReview('skipped', this)">
+                                ⏸️ Skipped (<span id="rev-filter-skipped-cnt">0</span>)
+                            </button>
+                            <button class="review-filter-pill flagged" data-filter="flagged" onclick="filterResultsReview('flagged', this)">
+                                🚩 Flagged (<span id="rev-filter-flagged-cnt">0</span>)
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Question Review Cards List -->
+                    <div class="review-cards-list" id="results-review-cards">
+                        <!-- Injected via JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==========================================================================
+         QUESTION PALETTE DRAWER
+         ========================================================================== -->
+    <div class="drawer-overlay" id="palette-drawer-overlay" onclick="toggleQuestionPalette()">
+        <div class="drawer-panel" onclick="event.stopPropagation()">
+            <div class="drawer-header">
+                <h3>Question Palette</h3>
+                <button class="icon-btn" onclick="toggleQuestionPalette()">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
+
+            <div class="palette-legend">
+                <div class="legend-item"><span class="legend-dot correct"></span> Correct</div>
+                <div class="legend-item"><span class="legend-dot wrong"></span> Incorrect</div>
+                <div class="legend-item"><span class="legend-dot flagged"></span> Bookmarked (★)</div>
+                <div class="legend-item"><span class="legend-dot answered"></span> Answered</div>
+            </div>
+
+            <div class="palette-grid" id="palette-cells-container">
+                <!-- Dynamically rendered cells -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         KEYBOARD SHORTCUTS MODAL
+         ========================================================================== -->
+    <div class="modal-overlay" id="shortcuts-modal-overlay" onclick="closeShortcutsModal()">
+        <div class="modal-card" onclick="event.stopPropagation()">
+            <div class="modal-header">
+                <h3>Keyboard Shortcuts</h3>
+                <button class="icon-btn" onclick="closeShortcutsModal()">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
+            <div class="shortcuts-list">
+                <div class="shortcut-item"><span>Select Option A, B, C, D</span> <span><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> or <kbd>A</kbd>-<kbd>D</kbd></span></div>
+                <div class="shortcut-item"><span>Next Question / Flip Card</span> <span><kbd>Enter</kbd> or <kbd>Space</kbd></span></div>
+                <div class="shortcut-item"><span>Previous Question</span> <span><kbd>←</kbd> or <kbd>P</kbd></span></div>
+                <div class="shortcut-item"><span>Bookmark / Star Question</span> <span><kbd>B</kbd></span></div>
+                <div class="shortcut-item"><span>Flag for Review</span> <span><kbd>F</kbd></span></div>
+                <div class="shortcut-item"><span>Toggle Question Grid</span> <span><kbd>G</kbd></span></div>
+                <div class="shortcut-item"><span>Toggle Audio FX</span> <span><kbd>S</kbd></span></div>
+                <div class="shortcut-item"><span>Toggle Light / Dark Mode</span> <span><kbd>T</kbd></span></div>
+                <div class="shortcut-item"><span>Close Modal / Drawer</span> <span><kbd>Esc</kbd></span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Application Logic -->
+    <script src="app.js"></script>
+</body>
+</html>

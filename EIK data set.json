@@ -1,0 +1,4727 @@
+[
+  {
+    "id": "IKS-001",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 1,
+    "question": "What is mathematics generally called in the Indian tradition mentioned in the notes?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Rasayan"
+      },
+      {
+        "label": "B",
+        "text": "Ganita"
+      },
+      {
+        "label": "C",
+        "text": "Jyotisa"
+      },
+      {
+        "label": "D",
+        "text": "Khagol"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Ganita"
+  },
+  {
+    "id": "IKS-002",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 2,
+    "question": "What does “Bija Ganita” refer to?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Arithmetic"
+      },
+      {
+        "label": "B",
+        "text": "Algebra"
+      },
+      {
+        "label": "C",
+        "text": "Geometry"
+      },
+      {
+        "label": "D",
+        "text": "Astronomy"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Algebra"
+  },
+  {
+    "id": "IKS-003",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 3,
+    "question": "Who wrote the Shulbasutra?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Aryabhata"
+      },
+      {
+        "label": "B",
+        "text": "Brahmagupta"
+      },
+      {
+        "label": "C",
+        "text": "Baudhayana"
+      },
+      {
+        "label": "D",
+        "text": "Bhaskaracharya"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Baudhayana"
+  },
+  {
+    "id": "IKS-004",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 4,
+    "question": "The Shulbasutra contains concepts similar to which theorem?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Newton's theorem"
+      },
+      {
+        "label": "B",
+        "text": "Pythagorean theorem"
+      },
+      {
+        "label": "C",
+        "text": "Binomial theorem"
+      },
+      {
+        "label": "D",
+        "text": "Fermat's theorem"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Pythagorean theorem"
+  },
+  {
+    "id": "IKS-005",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 5,
+    "question": "Who wrote Aryabhatiya around 499 AD?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Brahmagupta"
+      },
+      {
+        "label": "B",
+        "text": "Aryabhata"
+      },
+      {
+        "label": "C",
+        "text": "Mahaviracharya"
+      },
+      {
+        "label": "D",
+        "text": "Bhaskara-I"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Aryabhata"
+  },
+  {
+    "id": "IKS-006",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 6,
+    "question": "Which section of Aryabhatiya deals with mensuration, arithmetic and geometry?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Gitikapada"
+      },
+      {
+        "label": "B",
+        "text": "Ganitapada"
+      },
+      {
+        "label": "C",
+        "text": "Kalakriyapada"
+      },
+      {
+        "label": "D",
+        "text": "Golapada"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Ganitapada"
+  },
+  {
+    "id": "IKS-007",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 7,
+    "question": "According to Aryabhata, the Earth:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Is flat"
+      },
+      {
+        "label": "B",
+        "text": "Is round and rotates on its own axis"
+      },
+      {
+        "label": "C",
+        "text": "Does not move"
+      },
+      {
+        "label": "D",
+        "text": "Rotates around the Moon"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Is round and rotates on its own axis"
+  },
+  {
+    "id": "IKS-008",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 8,
+    "question": "Who mentioned zero as a number in Brahmasputa Siddhanta?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Aryabhata"
+      },
+      {
+        "label": "B",
+        "text": "Brahmagupta"
+      },
+      {
+        "label": "C",
+        "text": "Bhaskaracharya"
+      },
+      {
+        "label": "D",
+        "text": "Nagarjuna"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Brahmagupta"
+  },
+  {
+    "id": "IKS-009",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 9,
+    "question": "Who wrote Ganit Sara Sangraha?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Mahaviracharya"
+      },
+      {
+        "label": "B",
+        "text": "Brahmagupta"
+      },
+      {
+        "label": "C",
+        "text": "Baudhayana"
+      },
+      {
+        "label": "D",
+        "text": "Varahamihira"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Mahaviracharya"
+  },
+  {
+    "id": "IKS-010",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 10,
+    "question": "Siddhanta Shiromani was written by:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Aryabhata"
+      },
+      {
+        "label": "B",
+        "text": "Bhaskaracharya"
+      },
+      {
+        "label": "C",
+        "text": "Brahmagupta"
+      },
+      {
+        "label": "D",
+        "text": "Bhaskara-I"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Bhaskaracharya"
+  },
+  {
+    "id": "IKS-011",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 11,
+    "question": "Which section of Siddhanta Shiromani deals with arithmetic?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Bijganita"
+      },
+      {
+        "label": "B",
+        "text": "Goladhyaya"
+      },
+      {
+        "label": "C",
+        "text": "Lilavati"
+      },
+      {
+        "label": "D",
+        "text": "Grahaganita"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Lilavati"
+  },
+  {
+    "id": "IKS-012",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 12,
+    "question": "Who is referred to as the Father of Ayurveda in the notes?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Sushruta"
+      },
+      {
+        "label": "B",
+        "text": "Charak"
+      },
+      {
+        "label": "C",
+        "text": "Dhanvantari"
+      },
+      {
+        "label": "D",
+        "text": "Patanjali"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Charak"
+  },
+  {
+    "id": "IKS-013",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 13,
+    "question": "Which Veda contains references to diseases, cures and medicines?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Rig Veda"
+      },
+      {
+        "label": "B",
+        "text": "Sama Veda"
+      },
+      {
+        "label": "C",
+        "text": "Yajur Veda"
+      },
+      {
+        "label": "D",
+        "text": "Atharva Veda"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "Atharva Veda"
+  },
+  {
+    "id": "IKS-014",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 14,
+    "question": "What is described as the earliest codified document on Ayurveda?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Sushruta Samhita"
+      },
+      {
+        "label": "B",
+        "text": "Charaka Samhita"
+      },
+      {
+        "label": "C",
+        "text": "Rasaratnakara"
+      },
+      {
+        "label": "D",
+        "text": "Rasarnava"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Charaka Samhita"
+  },
+  {
+    "id": "IKS-015",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 15,
+    "question": "Sushruta Samhita mainly deals with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Mathematics"
+      },
+      {
+        "label": "B",
+        "text": "Surgery"
+      },
+      {
+        "label": "C",
+        "text": "Astronomy"
+      },
+      {
+        "label": "D",
+        "text": "Metallurgy"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Surgery"
+  },
+  {
+    "id": "IKS-016",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 16,
+    "question": "Sushruta was particularly known for:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Algebra and geometry"
+      },
+      {
+        "label": "B",
+        "text": "Rhinoplasty and ophthalmology"
+      },
+      {
+        "label": "C",
+        "text": "Shipbuilding"
+      },
+      {
+        "label": "D",
+        "text": "Astrology"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Rhinoplasty and ophthalmology"
+  },
+  {
+    "id": "IKS-017",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 17,
+    "question": "According to Charaka Samhita, the three Doshas are:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Earth, water and fire"
+      },
+      {
+        "label": "B",
+        "text": "Bile, phlegm and wind"
+      },
+      {
+        "label": "C",
+        "text": "Blood, flesh and marrow"
+      },
+      {
+        "label": "D",
+        "text": "Mind, body and energy"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Bile, phlegm and wind"
+  },
+  {
+    "id": "IKS-018",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 18,
+    "question": "Yoga was propounded by:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Patanjali"
+      },
+      {
+        "label": "B",
+        "text": "Charak"
+      },
+      {
+        "label": "C",
+        "text": "Sushruta"
+      },
+      {
+        "label": "D",
+        "text": "Nagarjuna"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Patanjali"
+  },
+  {
+    "id": "IKS-019",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 19,
+    "question": "In which year was Yoga inscribed by UNESCO on the Representative List of Intangible Cultural Heritage?",
+    "options": [
+      {
+        "label": "A",
+        "text": "2006"
+      },
+      {
+        "label": "B",
+        "text": "2010"
+      },
+      {
+        "label": "C",
+        "text": "2016"
+      },
+      {
+        "label": "D",
+        "text": "2020"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "2016"
+  },
+  {
+    "id": "IKS-020",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 20,
+    "question": "Which system of medicine has a Greek/Hellenistic origin?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Ayurveda"
+      },
+      {
+        "label": "B",
+        "text": "Siddha"
+      },
+      {
+        "label": "C",
+        "text": "Unani"
+      },
+      {
+        "label": "D",
+        "text": "Sowa-Rigpa"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Unani"
+  },
+  {
+    "id": "IKS-021",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 21,
+    "question": "Siddha medicine is largely practised in:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Kerala"
+      },
+      {
+        "label": "B",
+        "text": "Tamil Nadu"
+      },
+      {
+        "label": "C",
+        "text": "Bihar"
+      },
+      {
+        "label": "D",
+        "text": "Gujarat"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Tamil Nadu"
+  },
+  {
+    "id": "IKS-022",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 22,
+    "question": "Sowa-Rigpa is commonly known as the:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Hakim system"
+      },
+      {
+        "label": "B",
+        "text": "Amchi system"
+      },
+      {
+        "label": "C",
+        "text": "Siddhar system"
+      },
+      {
+        "label": "D",
+        "text": "Rasayana system"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Amchi system"
+  },
+  {
+    "id": "IKS-023",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 23,
+    "question": "Which of the following is NOT one of the Panchbhootas?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Earth"
+      },
+      {
+        "label": "B",
+        "text": "Fire"
+      },
+      {
+        "label": "C",
+        "text": "Water"
+      },
+      {
+        "label": "D",
+        "text": "Metal"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "Metal"
+  },
+  {
+    "id": "IKS-024",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 24,
+    "question": "What was chemistry called in ancient India according to the notes?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Rasayan Shastra"
+      },
+      {
+        "label": "B",
+        "text": "Ganita Shastra"
+      },
+      {
+        "label": "C",
+        "text": "Jyotisha Shastra"
+      },
+      {
+        "label": "D",
+        "text": "Khagol Shastra"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Rasayan Shastra"
+  },
+  {
+    "id": "IKS-025",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 25,
+    "question": "Which is an important evidence of Indian metallurgy mentioned in the notes?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Iron Pillar of Mehrauli"
+      },
+      {
+        "label": "B",
+        "text": "Sanchi Stupa"
+      },
+      {
+        "label": "C",
+        "text": "Nalanda University"
+      },
+      {
+        "label": "D",
+        "text": "Ajanta Caves"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Iron Pillar of Mehrauli"
+  },
+  {
+    "id": "IKS-026",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 26,
+    "question": "Nagarjuna was famous as a:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Mathematician"
+      },
+      {
+        "label": "B",
+        "text": "Metallurgist and alchemist"
+      },
+      {
+        "label": "C",
+        "text": "Surgeon"
+      },
+      {
+        "label": "D",
+        "text": "Astronomer"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Metallurgist and alchemist"
+  },
+  {
+    "id": "IKS-027",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 27,
+    "question": "Who contributed to geology, hydrology and ecology and wrote Brihat Samhita?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Aryabhata"
+      },
+      {
+        "label": "B",
+        "text": "Varahamihira"
+      },
+      {
+        "label": "C",
+        "text": "Nagarjuna"
+      },
+      {
+        "label": "D",
+        "text": "Brahmagupta"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Varahamihira"
+  },
+  {
+    "id": "IKS-028",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 28,
+    "question": "Yukti Kalpa Taru deals with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Ayurveda"
+      },
+      {
+        "label": "B",
+        "text": "Mathematics"
+      },
+      {
+        "label": "C",
+        "text": "Shipbuilding"
+      },
+      {
+        "label": "D",
+        "text": "Astronomy"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Shipbuilding"
+  },
+  {
+    "id": "IKS-029",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 29,
+    "question": "What was the ancient Indian term for a ship's compass or “Fish Machine”?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Nava Tala"
+      },
+      {
+        "label": "B",
+        "text": "Vata Vastra"
+      },
+      {
+        "label": "C",
+        "text": "Machayantra"
+      },
+      {
+        "label": "D",
+        "text": "Jeni Pata"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Machayantra"
+  },
+  {
+    "id": "IKS-030",
+    "source_file": "MCQ 1- IKS.docx",
+    "section": "Essence of Indian Knowledge System",
+    "question_number": 30,
+    "question": "Kalaripayattu originated in:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Kerala"
+      },
+      {
+        "label": "B",
+        "text": "Tamil Nadu"
+      },
+      {
+        "label": "C",
+        "text": "Maharashtra"
+      },
+      {
+        "label": "D",
+        "text": "Rajasthan"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Kerala"
+  },
+  {
+    "id": "IKS-031",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 1,
+    "question": "What does IKS stand for?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Indian Knowledge Studies"
+      },
+      {
+        "label": "B",
+        "text": "Indian Knowledge Systems"
+      },
+      {
+        "label": "C",
+        "text": "Indian Knowledge Sciences"
+      },
+      {
+        "label": "D",
+        "text": "Indian Cultural Studies"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Indian Knowledge Systems"
+  },
+  {
+    "id": "IKS-032",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 2,
+    "question": "Indian Knowledge Systems developed over:",
+    "options": [
+      {
+        "label": "A",
+        "text": "A few centuries"
+      },
+      {
+        "label": "B",
+        "text": "About 500 years"
+      },
+      {
+        "label": "C",
+        "text": "Many thousands of years"
+      },
+      {
+        "label": "D",
+        "text": "Only the modern period"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Many thousands of years"
+  },
+  {
+    "id": "IKS-033",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 3,
+    "question": "Which of the following is mentioned as a field contributed to by IKS?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Medicine"
+      },
+      {
+        "label": "B",
+        "text": "Astronomy"
+      },
+      {
+        "label": "C",
+        "text": "Mathematics"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-034",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 4,
+    "question": "Ancient Indians acquired knowledge through:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Observation and experimentation"
+      },
+      {
+        "label": "B",
+        "text": "Discussions and implementation"
+      },
+      {
+        "label": "C",
+        "text": "Practical application"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-035",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 5,
+    "question": "Which was an important method of transmitting knowledge in ancient India?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Teacher-student parampara"
+      },
+      {
+        "label": "B",
+        "text": "Television"
+      },
+      {
+        "label": "C",
+        "text": "Printed textbooks only"
+      },
+      {
+        "label": "D",
+        "text": "Digital databases"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Teacher-student parampara"
+  },
+  {
+    "id": "IKS-036",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 6,
+    "question": "Which of the following falls within the scope of IKS?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Mathematics"
+      },
+      {
+        "label": "B",
+        "text": "Astronomy"
+      },
+      {
+        "label": "C",
+        "text": "Ayurveda"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-037",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 7,
+    "question": "Ganita refers to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Philosophy"
+      },
+      {
+        "label": "B",
+        "text": "Mathematics"
+      },
+      {
+        "label": "C",
+        "text": "Medicine"
+      },
+      {
+        "label": "D",
+        "text": "Architecture"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Mathematics"
+  },
+  {
+    "id": "IKS-038",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 8,
+    "question": "Which area of IKS includes Vedanta, Nyaya and Samkhya?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Philosophy"
+      },
+      {
+        "label": "B",
+        "text": "Medicine"
+      },
+      {
+        "label": "C",
+        "text": "Engineering"
+      },
+      {
+        "label": "D",
+        "text": "Fine arts"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Philosophy"
+  },
+  {
+    "id": "IKS-039",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 9,
+    "question": "Kautilya's Arthashastra is associated mainly with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Statecraft"
+      },
+      {
+        "label": "B",
+        "text": "Astronomy"
+      },
+      {
+        "label": "C",
+        "text": "Medicine"
+      },
+      {
+        "label": "D",
+        "text": "Linguistics"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Statecraft"
+  },
+  {
+    "id": "IKS-040",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 10,
+    "question": "Vastu and Shilpa Shastra are related to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Mathematics"
+      },
+      {
+        "label": "B",
+        "text": "Spatial design and structural building"
+      },
+      {
+        "label": "C",
+        "text": "Medicine"
+      },
+      {
+        "label": "D",
+        "text": "Agriculture"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Spatial design and structural building"
+  },
+  {
+    "id": "IKS-041",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 11,
+    "question": "One key objective of IKS is preservation of:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Only modern technology"
+      },
+      {
+        "label": "B",
+        "text": "Ancient manuscripts and oral traditions"
+      },
+      {
+        "label": "C",
+        "text": "Foreign literature"
+      },
+      {
+        "label": "D",
+        "text": "Industrial techniques"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Ancient manuscripts and oral traditions"
+  },
+  {
+    "id": "IKS-042",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 12,
+    "question": "Integration of IKS aims to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Reject modern education"
+      },
+      {
+        "label": "B",
+        "text": "Blend traditional insights with modern education"
+      },
+      {
+        "label": "C",
+        "text": "Replace science"
+      },
+      {
+        "label": "D",
+        "text": "Remove traditional practices"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Blend traditional insights with modern education"
+  },
+  {
+    "id": "IKS-043",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 13,
+    "question": "Traditional ecological knowledge can contribute to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Sustainability"
+      },
+      {
+        "label": "B",
+        "text": "Industrialisation only"
+      },
+      {
+        "label": "C",
+        "text": "Urbanisation only"
+      },
+      {
+        "label": "D",
+        "text": "Commercialisation"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Sustainability"
+  },
+  {
+    "id": "IKS-044",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 14,
+    "question": "The objective of critical and holistic thinking is to connect science with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Ethics and philosophy"
+      },
+      {
+        "label": "B",
+        "text": "Human values"
+      },
+      {
+        "label": "C",
+        "text": "Both A and B"
+      },
+      {
+        "label": "D",
+        "text": "Neither A nor B"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Both A and B"
+  },
+  {
+    "id": "IKS-045",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 15,
+    "question": "Which system is mentioned as a holistic health practice?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Ayurveda"
+      },
+      {
+        "label": "B",
+        "text": "Yoga"
+      },
+      {
+        "label": "C",
+        "text": "Both A and B"
+      },
+      {
+        "label": "D",
+        "text": "None of these"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Both A and B"
+  },
+  {
+    "id": "IKS-046",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 16,
+    "question": "IKS seeks to understand the relationship between:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Individual, society, nature and universe"
+      },
+      {
+        "label": "B",
+        "text": "Only individuals"
+      },
+      {
+        "label": "C",
+        "text": "Only society and government"
+      },
+      {
+        "label": "D",
+        "text": "Only nature"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Individual, society, nature and universe"
+  },
+  {
+    "id": "IKS-047",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 17,
+    "question": "Which of the following is associated with linguistic knowledge in IKS?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Sanskrit grammar"
+      },
+      {
+        "label": "B",
+        "text": "Metallurgy"
+      },
+      {
+        "label": "C",
+        "text": "Agriculture"
+      },
+      {
+        "label": "D",
+        "text": "Architecture"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Sanskrit grammar"
+  },
+  {
+    "id": "IKS-048",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 18,
+    "question": "Which area includes classical Indian dance and music?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Fine arts"
+      },
+      {
+        "label": "B",
+        "text": "Statecraft"
+      },
+      {
+        "label": "C",
+        "text": "Astronomy"
+      },
+      {
+        "label": "D",
+        "text": "Medicine"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Fine arts"
+  },
+  {
+    "id": "IKS-049",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 19,
+    "question": "The preservation objective of IKS is important because traditional knowledge may:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Become too modern"
+      },
+      {
+        "label": "B",
+        "text": "Be lost"
+      },
+      {
+        "label": "C",
+        "text": "Become scientific"
+      },
+      {
+        "label": "D",
+        "text": "Become digital"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Be lost"
+  },
+  {
+    "id": "IKS-050",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 20,
+    "question": "The overall approach of IKS attempts to combine ancient wisdom with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Modern sustainable solutions"
+      },
+      {
+        "label": "B",
+        "text": "Only religious practices"
+      },
+      {
+        "label": "C",
+        "text": "Political systems"
+      },
+      {
+        "label": "D",
+        "text": "Foreign traditions"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Modern sustainable solutions"
+  },
+  {
+    "id": "IKS-051",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 21,
+    "question": "Which stream includes Vedas, Upanishads and Darshanas?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Medical Sciences"
+      },
+      {
+        "label": "B",
+        "text": "Vedic, Philosophical and Cognitive Sciences"
+      },
+      {
+        "label": "C",
+        "text": "Agricultural Sciences"
+      },
+      {
+        "label": "D",
+        "text": "Performing Arts"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Vedic, Philosophical and Cognitive Sciences"
+  },
+  {
+    "id": "IKS-052",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 22,
+    "question": "Historical and Civilizational Sciences include:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Indian history and archaeology"
+      },
+      {
+        "label": "B",
+        "text": "Chemistry only"
+      },
+      {
+        "label": "C",
+        "text": "Yoga only"
+      },
+      {
+        "label": "D",
+        "text": "Food traditions only"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Indian history and archaeology"
+  },
+  {
+    "id": "IKS-053",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 23,
+    "question": "Mathematics, astronomy and geometry belong to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Mathematical, Physical and Astronomical Sciences"
+      },
+      {
+        "label": "B",
+        "text": "Medical Sciences"
+      },
+      {
+        "label": "C",
+        "text": "Political Sciences"
+      },
+      {
+        "label": "D",
+        "text": "Fine Arts"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Mathematical, Physical and Astronomical Sciences"
+  },
+  {
+    "id": "IKS-054",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 24,
+    "question": "Which of the following is included under Language and Linguistics?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Sanskrit"
+      },
+      {
+        "label": "B",
+        "text": "Prakrit"
+      },
+      {
+        "label": "C",
+        "text": "Pali"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-055",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 25,
+    "question": "Political, Economic and Strategic Sciences include:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Governance"
+      },
+      {
+        "label": "B",
+        "text": "Diplomacy"
+      },
+      {
+        "label": "C",
+        "text": "Statecraft"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-056",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 26,
+    "question": "Ayurveda belongs to which stream?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Medical and Health Sciences"
+      },
+      {
+        "label": "B",
+        "text": "Fine Arts"
+      },
+      {
+        "label": "C",
+        "text": "Linguistics"
+      },
+      {
+        "label": "D",
+        "text": "Strategic Sciences"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Medical and Health Sciences"
+  },
+  {
+    "id": "IKS-057",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 27,
+    "question": "Traditional farming and water management are included under:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Agriculture, Veterinary and Animal Husbandry"
+      },
+      {
+        "label": "B",
+        "text": "Performing Arts"
+      },
+      {
+        "label": "C",
+        "text": "Linguistics"
+      },
+      {
+        "label": "D",
+        "text": "Philosophy"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Agriculture, Veterinary and Animal Husbandry"
+  },
+  {
+    "id": "IKS-058",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 28,
+    "question": "Music, dance and theatre belong to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Performing and Fine Arts"
+      },
+      {
+        "label": "B",
+        "text": "Medical Sciences"
+      },
+      {
+        "label": "C",
+        "text": "Mathematical Sciences"
+      },
+      {
+        "label": "D",
+        "text": "Political Sciences"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Performing and Fine Arts"
+  },
+  {
+    "id": "IKS-059",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 29,
+    "question": "Traditional architecture and town planning are part of:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Architecture, Engineering and Material Sciences"
+      },
+      {
+        "label": "B",
+        "text": "Medical Sciences"
+      },
+      {
+        "label": "C",
+        "text": "Culinary Sciences"
+      },
+      {
+        "label": "D",
+        "text": "Cognitive Sciences"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Architecture, Engineering and Material Sciences"
+  },
+  {
+    "id": "IKS-060",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 30,
+    "question": "Food traditions and nutrition are included under:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Culinary, Nutritional and Pharmacological Sciences"
+      },
+      {
+        "label": "B",
+        "text": "Historical Sciences"
+      },
+      {
+        "label": "C",
+        "text": "Political Sciences"
+      },
+      {
+        "label": "D",
+        "text": "Astronomical Sciences"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Culinary, Nutritional and Pharmacological Sciences"
+  },
+  {
+    "id": "IKS-061",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 31,
+    "question": "Which of the following is an example of a cognitive science within IKS?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Logic"
+      },
+      {
+        "label": "B",
+        "text": "Consciousness"
+      },
+      {
+        "label": "C",
+        "text": "Methods of inquiry"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-062",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 32,
+    "question": "Which languages are specifically mentioned under IKS linguistics?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Sanskrit and Prakrit"
+      },
+      {
+        "label": "B",
+        "text": "Pali and Tamil"
+      },
+      {
+        "label": "C",
+        "text": "Both A and B"
+      },
+      {
+        "label": "D",
+        "text": "Only Sanskrit"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Both A and B"
+  },
+  {
+    "id": "IKS-063",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 33,
+    "question": "The Arthashastra tradition is associated with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Political, Economic and Strategic Sciences"
+      },
+      {
+        "label": "B",
+        "text": "Medical Sciences"
+      },
+      {
+        "label": "C",
+        "text": "Performing Arts"
+      },
+      {
+        "label": "D",
+        "text": "Architecture"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Political, Economic and Strategic Sciences"
+  },
+  {
+    "id": "IKS-064",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 34,
+    "question": "Traditional animal care is associated with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Agriculture, Veterinary and Animal Husbandry"
+      },
+      {
+        "label": "B",
+        "text": "Linguistics"
+      },
+      {
+        "label": "C",
+        "text": "Philosophy"
+      },
+      {
+        "label": "D",
+        "text": "Astronomy"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Agriculture, Veterinary and Animal Husbandry"
+  },
+  {
+    "id": "IKS-065",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 35,
+    "question": "Sculpture and painting are included under:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Performing and Fine Arts"
+      },
+      {
+        "label": "B",
+        "text": "Medical Sciences"
+      },
+      {
+        "label": "C",
+        "text": "Political Sciences"
+      },
+      {
+        "label": "D",
+        "text": "Mathematical Sciences"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Performing and Fine Arts"
+  },
+  {
+    "id": "IKS-066",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 36,
+    "question": "Metallurgy is included in:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Architecture, Engineering and Material Sciences"
+      },
+      {
+        "label": "B",
+        "text": "Linguistics"
+      },
+      {
+        "label": "C",
+        "text": "Health Sciences"
+      },
+      {
+        "label": "D",
+        "text": "Fine Arts"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Architecture, Engineering and Material Sciences"
+  },
+  {
+    "id": "IKS-067",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 37,
+    "question": "Herbs and spices are particularly relevant to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Culinary, Nutritional and Pharmacological Sciences"
+      },
+      {
+        "label": "B",
+        "text": "Political Sciences"
+      },
+      {
+        "label": "C",
+        "text": "Astronomy"
+      },
+      {
+        "label": "D",
+        "text": "Historical Sciences"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Culinary, Nutritional and Pharmacological Sciences"
+  },
+  {
+    "id": "IKS-068",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 38,
+    "question": "The present IKS framework is described as:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Single-disciplinary"
+      },
+      {
+        "label": "B",
+        "text": "Interdisciplinary"
+      },
+      {
+        "label": "C",
+        "text": "Exclusively religious"
+      },
+      {
+        "label": "D",
+        "text": "Exclusively scientific"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Interdisciplinary"
+  },
+  {
+    "id": "IKS-069",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 39,
+    "question": "The IKS framework covers knowledge ranging from philosophy and history to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Mathematics and health"
+      },
+      {
+        "label": "B",
+        "text": "Agriculture and arts"
+      },
+      {
+        "label": "C",
+        "text": "Engineering and architecture"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-070",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 40,
+    "question": "Which statement best describes the different streams of IKS?",
+    "options": [
+      {
+        "label": "A",
+        "text": "They are completely separate"
+      },
+      {
+        "label": "B",
+        "text": "They form a broad and interconnected body of knowledge"
+      },
+      {
+        "label": "C",
+        "text": "They focus only on religion"
+      },
+      {
+        "label": "D",
+        "text": "They focus only on science"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "They form a broad and interconnected body of knowledge"
+  },
+  {
+    "id": "IKS-071",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 41,
+    "question": "IKS influenced Indian society by connecting knowledge with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Everyday life"
+      },
+      {
+        "label": "B",
+        "text": "Ethical conduct"
+      },
+      {
+        "label": "C",
+        "text": "Community welfare"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-072",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 42,
+    "question": "Traditional Indian education emphasized intellectual development along with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Character and discipline"
+      },
+      {
+        "label": "B",
+        "text": "Values"
+      },
+      {
+        "label": "C",
+        "text": "Practical skills"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-073",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 43,
+    "question": "The Gurukula tradition emphasized:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Close interaction between teacher and student"
+      },
+      {
+        "label": "B",
+        "text": "Observation"
+      },
+      {
+        "label": "C",
+        "text": "Practice and dialogue"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-074",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 44,
+    "question": "Scientific and mathematical thinking in IKS demonstrates the importance of:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Observation"
+      },
+      {
+        "label": "B",
+        "text": "Reasoning"
+      },
+      {
+        "label": "C",
+        "text": "Systematic study"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-075",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 45,
+    "question": "Ayurveda and Yoga contributed to approaches connecting:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Physical well-being and mental balance"
+      },
+      {
+        "label": "B",
+        "text": "Lifestyle and preventive care"
+      },
+      {
+        "label": "C",
+        "text": "Both A and B"
+      },
+      {
+        "label": "D",
+        "text": "Neither A nor B"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Both A and B"
+  },
+  {
+    "id": "IKS-076",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 46,
+    "question": "Which value influenced social thought and conduct?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Dharma"
+      },
+      {
+        "label": "B",
+        "text": "Self-discipline"
+      },
+      {
+        "label": "C",
+        "text": "Compassion"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-077",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 47,
+    "question": "Traditional agricultural practices often responded to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Local climate and available resources"
+      },
+      {
+        "label": "B",
+        "text": "Foreign industrial requirements"
+      },
+      {
+        "label": "C",
+        "text": "Modern technology only"
+      },
+      {
+        "label": "D",
+        "text": "Urban lifestyles"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Local climate and available resources"
+  },
+  {
+    "id": "IKS-078",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 48,
+    "question": "Traditional water-management practices contributed to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Sustainable living"
+      },
+      {
+        "label": "B",
+        "text": "Industrial production only"
+      },
+      {
+        "label": "C",
+        "text": "Urbanisation only"
+      },
+      {
+        "label": "D",
+        "text": "Political governance only"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Sustainable living"
+  },
+  {
+    "id": "IKS-079",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 49,
+    "question": "Music, dance, theatre and literature helped preserve:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Collective memory and cultural identity"
+      },
+      {
+        "label": "B",
+        "text": "Only scientific knowledge"
+      },
+      {
+        "label": "C",
+        "text": "Only political traditions"
+      },
+      {
+        "label": "D",
+        "text": "Only economic systems"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Collective memory and cultural identity"
+  },
+  {
+    "id": "IKS-080",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 50,
+    "question": "NEP 2020 encourages the integration of IKS into:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Education"
+      },
+      {
+        "label": "B",
+        "text": "Agriculture only"
+      },
+      {
+        "label": "C",
+        "text": "Industry only"
+      },
+      {
+        "label": "D",
+        "text": "Foreign policy"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Education"
+  },
+  {
+    "id": "IKS-081",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 51,
+    "question": "The integration of IKS under NEP 2020 is intended to use:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Scientifically studied approaches"
+      },
+      {
+        "label": "B",
+        "text": "Interdisciplinary approaches"
+      },
+      {
+        "label": "C",
+        "text": "Both A and B"
+      },
+      {
+        "label": "D",
+        "text": "Neither A nor B"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Both A and B"
+  },
+  {
+    "id": "IKS-082",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 52,
+    "question": "Which of the following is mentioned as an area through which IKS can be integrated into education?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Indian languages"
+      },
+      {
+        "label": "B",
+        "text": "Arts and culture"
+      },
+      {
+        "label": "C",
+        "text": "Mathematics and astronomy"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-083",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 53,
+    "question": "Traditional Indian education was concerned with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Social responsibility"
+      },
+      {
+        "label": "B",
+        "text": "Character development"
+      },
+      {
+        "label": "C",
+        "text": "Practical skills"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-084",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 54,
+    "question": "IKS contributed to health and well-being through:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Ayurveda"
+      },
+      {
+        "label": "B",
+        "text": "Yoga"
+      },
+      {
+        "label": "C",
+        "text": "Both A and B"
+      },
+      {
+        "label": "D",
+        "text": "Neither"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Both A and B"
+  },
+  {
+    "id": "IKS-085",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 55,
+    "question": "Sustainable living in traditional Indian society involved:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Agriculture"
+      },
+      {
+        "label": "B",
+        "text": "Water management"
+      },
+      {
+        "label": "C",
+        "text": "Architecture and ecology"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-086",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 56,
+    "question": "The teacher-student tradition placed importance on knowledge:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Transmission"
+      },
+      {
+        "label": "B",
+        "text": "Observation and practice"
+      },
+      {
+        "label": "C",
+        "text": "Dialogue"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-087",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 57,
+    "question": "Which of the following is an example of a social and ethical value associated with IKS?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Collective welfare"
+      },
+      {
+        "label": "B",
+        "text": "Compassion"
+      },
+      {
+        "label": "C",
+        "text": "Responsibility"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-088",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 58,
+    "question": "Arts and cultural traditions helped preserve Indian:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Cultural identity"
+      },
+      {
+        "label": "B",
+        "text": "Industrial technology only"
+      },
+      {
+        "label": "C",
+        "text": "Political power"
+      },
+      {
+        "label": "D",
+        "text": "Economic systems only"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Cultural identity"
+  },
+  {
+    "id": "IKS-089",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 59,
+    "question": "IKS influenced education by encouraging learning that was connected to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Real-life experience"
+      },
+      {
+        "label": "B",
+        "text": "Society"
+      },
+      {
+        "label": "C",
+        "text": "Values"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-090",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 60,
+    "question": "According to the material, IKS has contributed to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Education and health"
+      },
+      {
+        "label": "B",
+        "text": "Agriculture and governance"
+      },
+      {
+        "label": "C",
+        "text": "Arts and scientific inquiry"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-091",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 61,
+    "question": "In a globalised knowledge society, IKS should be studied:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Uncritically"
+      },
+      {
+        "label": "B",
+        "text": "Critically and accurately"
+      },
+      {
+        "label": "C",
+        "text": "Without documentation"
+      },
+      {
+        "label": "D",
+        "text": "Only as religious knowledge"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Critically and accurately"
+  },
+  {
+    "id": "IKS-092",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 62,
+    "question": "Traditional agricultural knowledge can inspire:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Resource-conscious solutions"
+      },
+      {
+        "label": "B",
+        "text": "Sustainable solutions"
+      },
+      {
+        "label": "C",
+        "text": "Locally appropriate solutions"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-093",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 63,
+    "question": "Yoga and Ayurveda can provide perspectives on:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Holistic well-being"
+      },
+      {
+        "label": "B",
+        "text": "Industrial production"
+      },
+      {
+        "label": "C",
+        "text": "Political administration only"
+      },
+      {
+        "label": "D",
+        "text": "Astronomy only"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Holistic well-being"
+  },
+  {
+    "id": "IKS-094",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 64,
+    "question": "Combining IKS with modern science can encourage:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Innovation"
+      },
+      {
+        "label": "B",
+        "text": "Interdisciplinary research"
+      },
+      {
+        "label": "C",
+        "text": "Both A and B"
+      },
+      {
+        "label": "D",
+        "text": "Neither A nor B"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Both A and B"
+  },
+  {
+    "id": "IKS-095",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 65,
+    "question": "Understanding India's intellectual heritage can strengthen:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Cultural awareness and identity"
+      },
+      {
+        "label": "B",
+        "text": "Industrialisation only"
+      },
+      {
+        "label": "C",
+        "text": "Political power"
+      },
+      {
+        "label": "D",
+        "text": "Economic competition only"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Cultural awareness and identity"
+  },
+  {
+    "id": "IKS-096",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 66,
+    "question": "IKS can participate in global academic dialogue when its concepts are:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Documented"
+      },
+      {
+        "label": "B",
+        "text": "Researched"
+      },
+      {
+        "label": "C",
+        "text": "Evaluated through rigorous scholarly methods"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-097",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 67,
+    "question": "Digital preservation of IKS can involve:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Digitisation"
+      },
+      {
+        "label": "B",
+        "text": "Databases"
+      },
+      {
+        "label": "C",
+        "text": "Language technologies"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-098",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 68,
+    "question": "Online learning can help preserve:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Manuscripts"
+      },
+      {
+        "label": "B",
+        "text": "Oral traditions"
+      },
+      {
+        "label": "C",
+        "text": "Arts and local knowledge"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-099",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 69,
+    "question": "IKS can contribute to contemporary problem-solving by combining traditional perspectives with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Contemporary knowledge"
+      },
+      {
+        "label": "B",
+        "text": "Only ancient texts"
+      },
+      {
+        "label": "C",
+        "text": "Only religious practices"
+      },
+      {
+        "label": "D",
+        "text": "Only traditional technology"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Contemporary knowledge"
+  },
+  {
+    "id": "IKS-100",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 70,
+    "question": "Which modern challenge is associated with environmental sustainability?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Climate change"
+      },
+      {
+        "label": "B",
+        "text": "Biodiversity loss"
+      },
+      {
+        "label": "C",
+        "text": "Both A and B"
+      },
+      {
+        "label": "D",
+        "text": "Neither A nor B"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Both A and B"
+  },
+  {
+    "id": "IKS-101",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 71,
+    "question": "IKS emphasizes responsible use of:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Planetary resources"
+      },
+      {
+        "label": "B",
+        "text": "Biodiversity"
+      },
+      {
+        "label": "C",
+        "text": "The environment"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-102",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 72,
+    "question": "Yoga and meditation are particularly relevant to modern concerns about:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Stress and emotional well-being"
+      },
+      {
+        "label": "B",
+        "text": "Metallurgy"
+      },
+      {
+        "label": "C",
+        "text": "Architecture"
+      },
+      {
+        "label": "D",
+        "text": "Trade"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Stress and emotional well-being"
+  },
+  {
+    "id": "IKS-103",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 73,
+    "question": "Indian Knowledge Systems can provide approaches to modern lifestyle diseases through emphasis on:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Physical activity"
+      },
+      {
+        "label": "B",
+        "text": "Healthy diet and routines"
+      },
+      {
+        "label": "C",
+        "text": "Body-mind harmony"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-104",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 74,
+    "question": "According to the material, IKS and modern science are:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Rivals"
+      },
+      {
+        "label": "B",
+        "text": "Completely unrelated"
+      },
+      {
+        "label": "C",
+        "text": "Capable of working together"
+      },
+      {
+        "label": "D",
+        "text": "Mutually exclusive"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Capable of working together"
+  },
+  {
+    "id": "IKS-105",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 75,
+    "question": "IKS is NOT intended to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Replace modern science and technology"
+      },
+      {
+        "label": "B",
+        "text": "Provide historical insights"
+      },
+      {
+        "label": "C",
+        "text": "Offer perspectives on current challenges"
+      },
+      {
+        "label": "D",
+        "text": "Contribute to sustainable solutions"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Replace modern science and technology"
+  },
+  {
+    "id": "IKS-106",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 76,
+    "question": "Sustainable development involves considering the relationship between:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Individuals"
+      },
+      {
+        "label": "B",
+        "text": "Societies"
+      },
+      {
+        "label": "C",
+        "text": "The planet's environment"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-107",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 77,
+    "question": "Preservation of biodiversity by Indian communities demonstrates the relevance of IKS to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Environmental protection"
+      },
+      {
+        "label": "B",
+        "text": "Industrial competition"
+      },
+      {
+        "label": "C",
+        "text": "Political administration"
+      },
+      {
+        "label": "D",
+        "text": "Linguistics"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Environmental protection"
+  },
+  {
+    "id": "IKS-108",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 78,
+    "question": "Ethical considerations in IKS may help address challenges related to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Technology and the information age"
+      },
+      {
+        "label": "B",
+        "text": "Only agriculture"
+      },
+      {
+        "label": "C",
+        "text": "Only architecture"
+      },
+      {
+        "label": "D",
+        "text": "Only traditional medicine"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Technology and the information age"
+  },
+  {
+    "id": "IKS-109",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 79,
+    "question": "One major benefit of studying IKS in the modern world is:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Generating innovative and sustainable solutions"
+      },
+      {
+        "label": "B",
+        "text": "Rejecting modern science"
+      },
+      {
+        "label": "C",
+        "text": "Avoiding global knowledge"
+      },
+      {
+        "label": "D",
+        "text": "Ending technological development"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Generating innovative and sustainable solutions"
+  },
+  {
+    "id": "IKS-110",
+    "source_file": "MCQ 2-IKS.docx",
+    "section": "Introduction, Streams, Role and Relevance of IKS",
+    "question_number": 80,
+    "question": "The overall relevance of IKS lies in its ability to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Preserve heritage only"
+      },
+      {
+        "label": "B",
+        "text": "Provide historical insights and contribute to present and future challenges"
+      },
+      {
+        "label": "C",
+        "text": "Replace all modern knowledge"
+      },
+      {
+        "label": "D",
+        "text": "Focus exclusively on spirituality"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Provide historical insights and contribute to present and future challenges"
+  },
+  {
+    "id": "IKS-111",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 1,
+    "question": "The Indian Knowledge System (IKS) is described as:",
+    "options": [
+      {
+        "label": "A",
+        "text": "A modern educational framework"
+      },
+      {
+        "label": "B",
+        "text": "One of the oldest and most enduring knowledge traditions"
+      },
+      {
+        "label": "C",
+        "text": "A system developed only during the medieval period"
+      },
+      {
+        "label": "D",
+        "text": "A purely religious tradition"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "One of the oldest and most enduring knowledge traditions"
+  },
+  {
+    "id": "IKS-112",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 2,
+    "question": "The evolution of IKS occurred through:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Observation, practical experience, rational inquiry, debate and ethical reflection"
+      },
+      {
+        "label": "B",
+        "text": "Military expansion alone"
+      },
+      {
+        "label": "C",
+        "text": "Foreign influence alone"
+      },
+      {
+        "label": "D",
+        "text": "Written texts only"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Observation, practical experience, rational inquiry, debate and ethical reflection"
+  },
+  {
+    "id": "IKS-113",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 3,
+    "question": "The earliest foundations of Indian knowledge traditions can be traced to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Vedic Period"
+      },
+      {
+        "label": "B",
+        "text": "Classical Period"
+      },
+      {
+        "label": "C",
+        "text": "Indus Valley Civilization"
+      },
+      {
+        "label": "D",
+        "text": "Medieval Period"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Indus Valley Civilization"
+  },
+  {
+    "id": "IKS-114",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 4,
+    "question": "The Indus Valley Civilization flourished approximately between:",
+    "options": [
+      {
+        "label": "A",
+        "text": "5000 BCE–3000 BCE"
+      },
+      {
+        "label": "B",
+        "text": "2500 BCE–1700 BCE"
+      },
+      {
+        "label": "C",
+        "text": "1500 BCE–600 BCE"
+      },
+      {
+        "label": "D",
+        "text": "600 BCE–600 CE"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "2500 BCE–1700 BCE"
+  },
+  {
+    "id": "IKS-115",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 5,
+    "question": "Which sites provide archaeological evidence of the Indus Valley Civilization?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Nalanda and Takṣaśilā"
+      },
+      {
+        "label": "B",
+        "text": "Harappa and Mohenjo-daro"
+      },
+      {
+        "label": "C",
+        "text": "Pataliputra and Ujjain"
+      },
+      {
+        "label": "D",
+        "text": "Varanasi and Taxila"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Harappa and Mohenjo-daro"
+  },
+  {
+    "id": "IKS-116",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 6,
+    "question": "The grid pattern of Indus Valley cities demonstrates knowledge of:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Philosophy and ethics"
+      },
+      {
+        "label": "B",
+        "text": "Geometry and urban design"
+      },
+      {
+        "label": "C",
+        "text": "Surgery and medicine"
+      },
+      {
+        "label": "D",
+        "text": "Linguistics"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Geometry and urban design"
+  },
+  {
+    "id": "IKS-117",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 7,
+    "question": "Covered drains connecting houses to main drainage lines demonstrate knowledge of:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Astronomy"
+      },
+      {
+        "label": "B",
+        "text": "Public health and civil engineering"
+      },
+      {
+        "label": "C",
+        "text": "Philosophy"
+      },
+      {
+        "label": "D",
+        "text": "Music"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Public health and civil engineering"
+  },
+  {
+    "id": "IKS-118",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 8,
+    "question": "Standardized brick sizes in the Indus Valley Civilization indicate an understanding of:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Measurement and quality control"
+      },
+      {
+        "label": "B",
+        "text": "Music and literature"
+      },
+      {
+        "label": "C",
+        "text": "Metaphysics"
+      },
+      {
+        "label": "D",
+        "text": "Ritual interpretation"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Measurement and quality control"
+  },
+  {
+    "id": "IKS-119",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 9,
+    "question": "The Vedic Period is roughly dated between:",
+    "options": [
+      {
+        "label": "A",
+        "text": "2500 BCE–1700 BCE"
+      },
+      {
+        "label": "B",
+        "text": "1500 BCE–600 BCE"
+      },
+      {
+        "label": "C",
+        "text": "600 BCE–600 CE"
+      },
+      {
+        "label": "D",
+        "text": "600 CE–1700 CE"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "1500 BCE–600 BCE"
+  },
+  {
+    "id": "IKS-120",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 10,
+    "question": "The term Śruti means:",
+    "options": [
+      {
+        "label": "A",
+        "text": "That which is written"
+      },
+      {
+        "label": "B",
+        "text": "That which is debated"
+      },
+      {
+        "label": "C",
+        "text": "That which is heard"
+      },
+      {
+        "label": "D",
+        "text": "That which is observed"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "That which is heard"
+  },
+  {
+    "id": "IKS-121",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 11,
+    "question": "Knowledge during the Vedic period was primarily preserved through:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Printed books"
+      },
+      {
+        "label": "B",
+        "text": "Oral tradition and structured chanting"
+      },
+      {
+        "label": "C",
+        "text": "Digital records"
+      },
+      {
+        "label": "D",
+        "text": "Stone inscriptions"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Oral tradition and structured chanting"
+  },
+  {
+    "id": "IKS-122",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 12,
+    "question": "The Guru–Śiṣya Parampara refers to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "A system of taxation"
+      },
+      {
+        "label": "B",
+        "text": "A teacher–student tradition"
+      },
+      {
+        "label": "C",
+        "text": "A system of urban planning"
+      },
+      {
+        "label": "D",
+        "text": "A medical system"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "A teacher–student tradition"
+  },
+  {
+    "id": "IKS-123",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 13,
+    "question": "In the Guru–Śiṣya tradition, education included:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Only intellectual learning"
+      },
+      {
+        "label": "B",
+        "text": "Only physical training"
+      },
+      {
+        "label": "C",
+        "text": "Moral conduct, self-discipline and social responsibility"
+      },
+      {
+        "label": "D",
+        "text": "Only religious rituals"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Moral conduct, self-discipline and social responsibility"
+  },
+  {
+    "id": "IKS-124",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 14,
+    "question": "Which of the following is NOT one of the four Vedas?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Ṛig Veda"
+      },
+      {
+        "label": "B",
+        "text": "Yajur Veda"
+      },
+      {
+        "label": "C",
+        "text": "Sāma Veda"
+      },
+      {
+        "label": "D",
+        "text": "Yoga Veda"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "Yoga Veda"
+  },
+  {
+    "id": "IKS-125",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 15,
+    "question": "The Ṛig Veda primarily contains:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Hymns"
+      },
+      {
+        "label": "B",
+        "text": "Rituals"
+      },
+      {
+        "label": "C",
+        "text": "Music"
+      },
+      {
+        "label": "D",
+        "text": "Surgical procedures"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Hymns"
+  },
+  {
+    "id": "IKS-126",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 16,
+    "question": "The Yajur Veda is mainly associated with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Music"
+      },
+      {
+        "label": "B",
+        "text": "Rituals"
+      },
+      {
+        "label": "C",
+        "text": "Health knowledge"
+      },
+      {
+        "label": "D",
+        "text": "Logic"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Rituals"
+  },
+  {
+    "id": "IKS-127",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 17,
+    "question": "The Sāma Veda is associated with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Music"
+      },
+      {
+        "label": "B",
+        "text": "Surgery"
+      },
+      {
+        "label": "C",
+        "text": "Mathematics"
+      },
+      {
+        "label": "D",
+        "text": "Astronomy"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Music"
+  },
+  {
+    "id": "IKS-128",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 18,
+    "question": "The Atharva Veda contains knowledge related to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Social and health matters"
+      },
+      {
+        "label": "B",
+        "text": "Only geometry"
+      },
+      {
+        "label": "C",
+        "text": "Only music"
+      },
+      {
+        "label": "D",
+        "text": "Metallurgy"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Social and health matters"
+  },
+  {
+    "id": "IKS-129",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 19,
+    "question": "The auxiliary disciplines developed to preserve and correctly interpret the Vedas are called:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Darśanas"
+      },
+      {
+        "label": "B",
+        "text": "Vedāṅgas"
+      },
+      {
+        "label": "C",
+        "text": "Doṣas"
+      },
+      {
+        "label": "D",
+        "text": "Saṃhitās"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Vedāṅgas"
+  },
+  {
+    "id": "IKS-130",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 20,
+    "question": "Which of the following was a Vedāṅga?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Phonetics"
+      },
+      {
+        "label": "B",
+        "text": "Surgery"
+      },
+      {
+        "label": "C",
+        "text": "Metallurgy"
+      },
+      {
+        "label": "D",
+        "text": "Architecture"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Phonetics"
+  },
+  {
+    "id": "IKS-131",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 21,
+    "question": "The Classical Period of IKS approximately spanned:",
+    "options": [
+      {
+        "label": "A",
+        "text": "2500 BCE–1700 BCE"
+      },
+      {
+        "label": "B",
+        "text": "1500 BCE–600 BCE"
+      },
+      {
+        "label": "C",
+        "text": "600 BCE–600 CE"
+      },
+      {
+        "label": "D",
+        "text": "600 CE–1700 CE"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "600 BCE–600 CE"
+  },
+  {
+    "id": "IKS-132",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 22,
+    "question": "The Classical Period was particularly important for:",
+    "options": [
+      {
+        "label": "A",
+        "text": "The decline of knowledge"
+      },
+      {
+        "label": "B",
+        "text": "Systematization and expansion of knowledge"
+      },
+      {
+        "label": "C",
+        "text": "The beginning of the Indus Valley Civilization"
+      },
+      {
+        "label": "D",
+        "text": "The replacement of all Indian traditions"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Systematization and expansion of knowledge"
+  },
+  {
+    "id": "IKS-133",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 23,
+    "question": "The term Darśana means:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Science of life"
+      },
+      {
+        "label": "B",
+        "text": "Way of seeing reality"
+      },
+      {
+        "label": "C",
+        "text": "That which is heard"
+      },
+      {
+        "label": "D",
+        "text": "Knowledge of medicine"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Way of seeing reality"
+  },
+  {
+    "id": "IKS-134",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 24,
+    "question": "How many major schools constitute the Ṣaḍ-Darśanas?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Four"
+      },
+      {
+        "label": "B",
+        "text": "Five"
+      },
+      {
+        "label": "C",
+        "text": "Six"
+      },
+      {
+        "label": "D",
+        "text": "Eight"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Six"
+  },
+  {
+    "id": "IKS-135",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 25,
+    "question": "Which of the following is one of the Ṣaḍ-Darśanas?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Nyāya"
+      },
+      {
+        "label": "B",
+        "text": "Ayurveda"
+      },
+      {
+        "label": "C",
+        "text": "Śulba"
+      },
+      {
+        "label": "D",
+        "text": "Caraka"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Nyāya"
+  },
+  {
+    "id": "IKS-136",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 26,
+    "question": "Nyāya is primarily associated with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Logic and reasoning"
+      },
+      {
+        "label": "B",
+        "text": "Music"
+      },
+      {
+        "label": "C",
+        "text": "Surgery"
+      },
+      {
+        "label": "D",
+        "text": "Atomic theory"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Logic and reasoning"
+  },
+  {
+    "id": "IKS-137",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 27,
+    "question": "Vaiśeṣika is associated with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Mind control"
+      },
+      {
+        "label": "B",
+        "text": "Atomic theory"
+      },
+      {
+        "label": "C",
+        "text": "Ritual interpretation"
+      },
+      {
+        "label": "D",
+        "text": "Ultimate reality"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Atomic theory"
+  },
+  {
+    "id": "IKS-138",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 28,
+    "question": "Sāṃkhya is associated with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Dualism of matter and consciousness"
+      },
+      {
+        "label": "B",
+        "text": "Surgery"
+      },
+      {
+        "label": "C",
+        "text": "Geometry"
+      },
+      {
+        "label": "D",
+        "text": "Grammar"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Dualism of matter and consciousness"
+  },
+  {
+    "id": "IKS-139",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 29,
+    "question": "Yoga primarily focuses on:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Ritual interpretation"
+      },
+      {
+        "label": "B",
+        "text": "Mind control and discipline"
+      },
+      {
+        "label": "C",
+        "text": "Atomic theory"
+      },
+      {
+        "label": "D",
+        "text": "Metallurgy"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Mind control and discipline"
+  },
+  {
+    "id": "IKS-140",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 30,
+    "question": "Mīmāṃsā is primarily concerned with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Ultimate reality"
+      },
+      {
+        "label": "B",
+        "text": "Ritual interpretation"
+      },
+      {
+        "label": "C",
+        "text": "Astronomy"
+      },
+      {
+        "label": "D",
+        "text": "Medicine"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Ritual interpretation"
+  },
+  {
+    "id": "IKS-141",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 31,
+    "question": "Vedānta primarily deals with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Ultimate reality"
+      },
+      {
+        "label": "B",
+        "text": "Urban planning"
+      },
+      {
+        "label": "C",
+        "text": "Surgery"
+      },
+      {
+        "label": "D",
+        "text": "Standardized measurements"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Ultimate reality"
+  },
+  {
+    "id": "IKS-142",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 32,
+    "question": "The Nyāya system contributed particularly to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Formal logic, inference and debate"
+      },
+      {
+        "label": "B",
+        "text": "Surgical instruments"
+      },
+      {
+        "label": "C",
+        "text": "Steel production"
+      },
+      {
+        "label": "D",
+        "text": "Urban drainage"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Formal logic, inference and debate"
+  },
+  {
+    "id": "IKS-143",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 33,
+    "question": "The Śulba Sūtras presented precise:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Medical principles"
+      },
+      {
+        "label": "B",
+        "text": "Geometric principles"
+      },
+      {
+        "label": "C",
+        "text": "Musical principles"
+      },
+      {
+        "label": "D",
+        "text": "Political principles"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Geometric principles"
+  },
+  {
+    "id": "IKS-144",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 34,
+    "question": "The geometric principles of the Śulba Sūtras included concepts equivalent to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Newton's laws"
+      },
+      {
+        "label": "B",
+        "text": "Pythagorean theorem"
+      },
+      {
+        "label": "C",
+        "text": "Laws of thermodynamics"
+      },
+      {
+        "label": "D",
+        "text": "Theory of relativity"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Pythagorean theorem"
+  },
+  {
+    "id": "IKS-145",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 35,
+    "question": "Āryabhaṭa is associated with the work:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Caraka Saṃhitā"
+      },
+      {
+        "label": "B",
+        "text": "Āryabhaṭīya"
+      },
+      {
+        "label": "C",
+        "text": "Suśruta Saṃhitā"
+      },
+      {
+        "label": "D",
+        "text": "Śulba Sūtra"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Āryabhaṭīya"
+  },
+  {
+    "id": "IKS-146",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 36,
+    "question": "According to the file, Āryabhaṭa contributed to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Place-value notation, approximation of π and understanding Earth's rotation"
+      },
+      {
+        "label": "B",
+        "text": "Surgical instruments only"
+      },
+      {
+        "label": "C",
+        "text": "Urban drainage only"
+      },
+      {
+        "label": "D",
+        "text": "Ritual interpretation only"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Place-value notation, approximation of π and understanding Earth's rotation"
+  },
+  {
+    "id": "IKS-147",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 37,
+    "question": "Takṣaśilā and Nālandā were:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Ancient centers of higher education"
+      },
+      {
+        "label": "B",
+        "text": "Military centers"
+      },
+      {
+        "label": "C",
+        "text": "Trading ports"
+      },
+      {
+        "label": "D",
+        "text": "Medical instruments"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Ancient centers of higher education"
+  },
+  {
+    "id": "IKS-148",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 38,
+    "question": "Takṣaśilā and Nālandā offered:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Only religious education"
+      },
+      {
+        "label": "B",
+        "text": "Multidisciplinary education"
+      },
+      {
+        "label": "C",
+        "text": "Only military training"
+      },
+      {
+        "label": "D",
+        "text": "Only agricultural education"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Multidisciplinary education"
+  },
+  {
+    "id": "IKS-149",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 39,
+    "question": "Ayurveda literally means:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Science of mathematics"
+      },
+      {
+        "label": "B",
+        "text": "Science of life"
+      },
+      {
+        "label": "C",
+        "text": "Science of astronomy"
+      },
+      {
+        "label": "D",
+        "text": "Science of philosophy"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Science of life"
+  },
+  {
+    "id": "IKS-150",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 40,
+    "question": "Ayurveda is based on balance among:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Three Doṣas"
+      },
+      {
+        "label": "B",
+        "text": "Four Vedas"
+      },
+      {
+        "label": "C",
+        "text": "Six Darśanas"
+      },
+      {
+        "label": "D",
+        "text": "Five elements only"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Three Doṣas"
+  },
+  {
+    "id": "IKS-151",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 41,
+    "question": "Which Doṣa is associated with movement?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Pitta"
+      },
+      {
+        "label": "B",
+        "text": "Kapha"
+      },
+      {
+        "label": "C",
+        "text": "Vāta"
+      },
+      {
+        "label": "D",
+        "text": "Sāma"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Vāta"
+  },
+  {
+    "id": "IKS-152",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 42,
+    "question": "Pitta is associated with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Structure"
+      },
+      {
+        "label": "B",
+        "text": "Movement"
+      },
+      {
+        "label": "C",
+        "text": "Metabolism"
+      },
+      {
+        "label": "D",
+        "text": "Logic"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "Metabolism"
+  },
+  {
+    "id": "IKS-153",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 43,
+    "question": "Kapha is associated with:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Structure"
+      },
+      {
+        "label": "B",
+        "text": "Metabolism"
+      },
+      {
+        "label": "C",
+        "text": "Movement"
+      },
+      {
+        "label": "D",
+        "text": "Reasoning"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Structure"
+  },
+  {
+    "id": "IKS-154",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 44,
+    "question": "The Caraka Saṃhitā focused mainly on:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Internal medicine, diagnosis, pharmacology and preventive healthcare"
+      },
+      {
+        "label": "B",
+        "text": "Urban planning"
+      },
+      {
+        "label": "C",
+        "text": "Metallurgy"
+      },
+      {
+        "label": "D",
+        "text": "Astronomy"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Internal medicine, diagnosis, pharmacology and preventive healthcare"
+  },
+  {
+    "id": "IKS-155",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 45,
+    "question": "The Suśruta Saṃhitā focused mainly on:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Music and chanting"
+      },
+      {
+        "label": "B",
+        "text": "Surgery, anatomy and surgical instruments"
+      },
+      {
+        "label": "C",
+        "text": "Logic and reasoning"
+      },
+      {
+        "label": "D",
+        "text": "Ritual interpretation"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Surgery, anatomy and surgical instruments"
+  },
+  {
+    "id": "IKS-156",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 46,
+    "question": "Which surgical procedure was described by Suśruta according to the file?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Rhinoplasty"
+      },
+      {
+        "label": "B",
+        "text": "Heart transplantation"
+      },
+      {
+        "label": "C",
+        "text": "Robotic surgery"
+      },
+      {
+        "label": "D",
+        "text": "Laser surgery"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Rhinoplasty"
+  },
+  {
+    "id": "IKS-157",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 47,
+    "question": "The medieval period of IKS was approximately:",
+    "options": [
+      {
+        "label": "A",
+        "text": "1500 BCE–600 BCE"
+      },
+      {
+        "label": "B",
+        "text": "600 BCE–600 CE"
+      },
+      {
+        "label": "C",
+        "text": "600 CE–1700 CE"
+      },
+      {
+        "label": "D",
+        "text": "1700 CE–1947 CE"
+      }
+    ],
+    "correct_answer": "C",
+    "correct_answer_text": "600 CE–1700 CE"
+  },
+  {
+    "id": "IKS-158",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 48,
+    "question": "The medieval period was characterized by interaction between Indian knowledge traditions and:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Only Greek scholarship"
+      },
+      {
+        "label": "B",
+        "text": "Persian, Arabic and Islamic scholarship"
+      },
+      {
+        "label": "C",
+        "text": "Only European scholarship"
+      },
+      {
+        "label": "D",
+        "text": "Only Chinese scholarship"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Persian, Arabic and Islamic scholarship"
+  },
+  {
+    "id": "IKS-159",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 49,
+    "question": "During the medieval period, Indian texts were translated particularly into:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Latin and Greek"
+      },
+      {
+        "label": "B",
+        "text": "Arabic and Persian"
+      },
+      {
+        "label": "C",
+        "text": "French and German"
+      },
+      {
+        "label": "D",
+        "text": "Chinese and Japanese"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Arabic and Persian"
+  },
+  {
+    "id": "IKS-160",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 50,
+    "question": "Wootz steel was:",
+    "options": [
+      {
+        "label": "A",
+        "text": "A low-carbon wooden material"
+      },
+      {
+        "label": "B",
+        "text": "A high-carbon steel developed in India"
+      },
+      {
+        "label": "C",
+        "text": "A type of medicine"
+      },
+      {
+        "label": "D",
+        "text": "A type of manuscript"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "A high-carbon steel developed in India"
+  },
+  {
+    "id": "IKS-161",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 51,
+    "question": "Wootz steel was used in the making of:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Roman shields"
+      },
+      {
+        "label": "B",
+        "text": "Damascus swords"
+      },
+      {
+        "label": "C",
+        "text": "Indian temples"
+      },
+      {
+        "label": "D",
+        "text": "Musical instruments"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Damascus swords"
+  },
+  {
+    "id": "IKS-162",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 52,
+    "question": "The medieval period demonstrates that IKS:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Was completely isolated"
+      },
+      {
+        "label": "B",
+        "text": "Was open to exchange and synthesis with other cultures"
+      },
+      {
+        "label": "C",
+        "text": "Rejected all foreign knowledge"
+      },
+      {
+        "label": "D",
+        "text": "Had no scientific development"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Was open to exchange and synthesis with other cultures"
+  },
+  {
+    "id": "IKS-163",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 53,
+    "question": "The colonial period particularly caused:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Expansion of gurukul education"
+      },
+      {
+        "label": "B",
+        "text": "Disruption in the continuity of Indian Knowledge Systems"
+      },
+      {
+        "label": "C",
+        "text": "Development of Vedic oral traditions"
+      },
+      {
+        "label": "D",
+        "text": "Growth of ancient universities"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Disruption in the continuity of Indian Knowledge Systems"
+  },
+  {
+    "id": "IKS-164",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 54,
+    "question": "Macaulay’s Minute on Education was introduced in:",
+    "options": [
+      {
+        "label": "A",
+        "text": "1757"
+      },
+      {
+        "label": "B",
+        "text": "1835"
+      },
+      {
+        "label": "C",
+        "text": "1857"
+      },
+      {
+        "label": "D",
+        "text": "1947"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "1835"
+  },
+  {
+    "id": "IKS-165",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 55,
+    "question": "Macaulay’s Minute on Education prioritized:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Sanskrit education"
+      },
+      {
+        "label": "B",
+        "text": "English education and Western curricula"
+      },
+      {
+        "label": "C",
+        "text": "Gurukul education"
+      },
+      {
+        "label": "D",
+        "text": "Traditional medicine"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "English education and Western curricula"
+  },
+  {
+    "id": "IKS-166",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 56,
+    "question": "During the colonial period, traditional institutions such as ______ declined.",
+    "options": [
+      {
+        "label": "A",
+        "text": "Universities"
+      },
+      {
+        "label": "B",
+        "text": "Gurukuls"
+      },
+      {
+        "label": "C",
+        "text": "Laboratories"
+      },
+      {
+        "label": "D",
+        "text": "Museums"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Gurukuls"
+  },
+  {
+    "id": "IKS-167",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 57,
+    "question": "After independence in 1947, efforts were made to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Eliminate Indian knowledge traditions"
+      },
+      {
+        "label": "B",
+        "text": "Rediscover, preserve and reassess IKS"
+      },
+      {
+        "label": "C",
+        "text": "Stop research into classical texts"
+      },
+      {
+        "label": "D",
+        "text": "Replace all traditional knowledge"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Rediscover, preserve and reassess IKS"
+  },
+  {
+    "id": "IKS-168",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 58,
+    "question": "In recent years, IKS has increasingly been integrated into:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Higher education curricula"
+      },
+      {
+        "label": "B",
+        "text": "Only primary education"
+      },
+      {
+        "label": "C",
+        "text": "Only military education"
+      },
+      {
+        "label": "D",
+        "text": "Only informal education"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Higher education curricula"
+  },
+  {
+    "id": "IKS-169",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 59,
+    "question": "Contemporary IKS revival emphasizes:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Scientific validation and interdisciplinary research"
+      },
+      {
+        "label": "B",
+        "text": "Rejection of modern science"
+      },
+      {
+        "label": "C",
+        "text": "Preservation without research"
+      },
+      {
+        "label": "D",
+        "text": "Avoiding engineering education"
+      }
+    ],
+    "correct_answer": "A",
+    "correct_answer_text": "Scientific validation and interdisciplinary research"
+  },
+  {
+    "id": "IKS-170",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 60,
+    "question": "Which of the following is identified as a modern challenge where traditional knowledge may offer insights?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Sustainability"
+      },
+      {
+        "label": "B",
+        "text": "Healthcare"
+      },
+      {
+        "label": "C",
+        "text": "Ethical technology development"
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "correct_answer_text": "All of the above"
+  },
+  {
+    "id": "IKS-171",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 61,
+    "question": "Which sequence correctly represents the broad historical evolution described in the file?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Colonial → Vedic → Indus Valley → Medieval → Classical"
+      },
+      {
+        "label": "B",
+        "text": "Indus Valley → Vedic → Classical → Medieval → Colonial → Post-Independence"
+      },
+      {
+        "label": "C",
+        "text": "Vedic → Indus Valley → Colonial → Classical → Medieval"
+      },
+      {
+        "label": "D",
+        "text": "Classical → Vedic → Medieval → Indus Valley → Colonial"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Indus Valley → Vedic → Classical → Medieval → Colonial → Post-Independence"
+  },
+  {
+    "id": "IKS-172",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 62,
+    "question": "The Indus Valley Civilization represents the earliest ______ layer of IKS.",
+    "options": [
+      {
+        "label": "A",
+        "text": "Philosophical"
+      },
+      {
+        "label": "B",
+        "text": "Applied"
+      },
+      {
+        "label": "C",
+        "text": "Literary"
+      },
+      {
+        "label": "D",
+        "text": "Digital"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Applied"
+  },
+  {
+    "id": "IKS-173",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 63,
+    "question": "Which period saw knowledge increasingly codified into written texts?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Indus Valley Period"
+      },
+      {
+        "label": "B",
+        "text": "Classical Period"
+      },
+      {
+        "label": "C",
+        "text": "Colonial Period"
+      },
+      {
+        "label": "D",
+        "text": "Post-Independence Period"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Classical Period"
+  },
+  {
+    "id": "IKS-174",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 64,
+    "question": "Which feature best describes IKS according to the conclusion?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Static and unchanging"
+      },
+      {
+        "label": "B",
+        "text": "Dynamic and resilient"
+      },
+      {
+        "label": "C",
+        "text": "Limited to religious knowledge"
+      },
+      {
+        "label": "D",
+        "text": "Dependent entirely on Western traditions"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "Dynamic and resilient"
+  },
+  {
+    "id": "IKS-175",
+    "source_file": "MCQ 3-IKS Historical context.docx",
+    "section": "Historical Context and Evolution of IKS",
+    "question_number": 65,
+    "question": "Understanding the historical context of IKS helps students recognize it as:",
+    "options": [
+      {
+        "label": "A",
+        "text": "A purely ancient system with no modern relevance"
+      },
+      {
+        "label": "B",
+        "text": "A living system of knowledge"
+      },
+      {
+        "label": "C",
+        "text": "A system limited to medicine"
+      },
+      {
+        "label": "D",
+        "text": "A system that ended during colonial rule"
+      }
+    ],
+    "correct_answer": "B",
+    "correct_answer_text": "A living system of knowledge"
+  }
+]
